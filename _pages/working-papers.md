@@ -7,9 +7,9 @@ author_profile: true
 
 
   
-2. Federal Reserve speeches and sovereign credit risk
-  - with Hitesh Doshi, Ankit Kumar and Jalaj Pathak
-  - Working paper link on SSRN: <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4738521>
+# 2. Federal Reserve speeches and sovereign credit risk
+#   - with Hitesh Doshi, Ankit Kumar and Jalaj Pathak
+#   - Working paper link on SSRN: <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4738521>
   
 
 3. Fog to pyre: The impact of Supreme Court judgment complexity on dowry deaths
@@ -36,10 +36,10 @@ author_profile: true
 
 # Works in progress
 
-1. Seeking Alpha: More Sophisticated Than Meets the Eye
-  - with Duo (Selina) Pei and Xing Huan 
-3. Federal Reserve Speeches and the FOMC risk premium
-  - with Hitesh Doshi and Jalaj Pathak
+# 1. Seeking Alpha: More Sophisticated Than Meets the Eye
+#   - with Duo (Selina) Pei and Xing Huan 
+# 3. Federal Reserve Speeches and the FOMC risk premium
+#   - with Hitesh Doshi and Jalaj Pathak
 4. When Less Is More: Board Gender Diversity, Climate Risk Disclosure, and Environmental Performance
   - with Jalaj Pathak, Arun Upadhyay and Chi Zhang
 5. US banks' exposure to common banking factors
