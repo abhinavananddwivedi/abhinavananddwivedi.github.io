@@ -17,14 +17,14 @@ author_profile: true
 
 - Abhinav Anand, Xing Huan and Jalaj Pathak. 
 10-K Readability and Shareholder Proposals on Corporate Governance. 
-*<u>Corporate Governance: An International Review</u>*, 34, no. 1: 18–40.
+*<u>Corporate Governance: An International Review</u>*, 34, no. 1: 18–40. (2026).
   - Preprint: [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5238010)
 - Narendra Nath Kushwaha, Abhinav Anand, M Jayadev, and Dasaratha V Rama. 
 How Do Auditors in India Respond to Related Party Transactions? 
 *<u>Current Issues in Auditing</u>*, 1 May 2026; 20 (1): P53–P58.
 - Narendra Nath Kushwaha, Abhinav Anand, M Jayadev, and Kannan Raghunandan. 
 Related Party Transactions and Audit Fees: Indian Evidence. 
-*<u>Auditing: A Journal of Practice & Theory</u>*, 1--21. (2024)
+*<u>Auditing: A Journal of Practice & Theory</u>*, 1--21. (2024).
   - Preprint: [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4139071)
 - Abhinav Anand, Souvik Dutta and Prithwiraj Mukherjee. Platform Exploitation in the Sharing Economy. 
 *<u>Operations Research Letters</u>*, 51, 47-53. (2023).
