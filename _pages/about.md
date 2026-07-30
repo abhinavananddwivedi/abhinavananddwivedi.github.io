@@ -11,9 +11,8 @@ redirect_from:
 # About me
 
 <div style="text-align: justify"> My research interests span the fields of financial economics and game theory. 
-In finance, I work in corporate finance, asset pricing, corporate governance, 
-banking and risk management, quantitative finance, bankruptcy, fat tails and power laws; and
-central banking. In theoretical economics, I am interested in contract theory, mechanism design 
+In finance, I work in banking and risk management, asset pricing, quantitative finance and corporate 
+finance and governance. In theoretical economics, I am mainly interested in contract theory, mechanism design 
 and principal-agent problems. </div> <br/>
 
 # Employment
