@@ -12,8 +12,8 @@ main:
   - title: "Consulting"
     url: /consulting/
     
-  - title: "Book: Stochastic Calculus"
-    url: /book/
+  # - title: "Book: Stochastic Calculus"
+  #   url: /book/
     
   - title: "Notes"
     url: /notes/
