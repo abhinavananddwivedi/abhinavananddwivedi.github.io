@@ -7,18 +7,20 @@ author_profile: true
 
 ## IIM Kozhikode
 
-- Financial Modeling [2025, 2026]
+- Financial Econometrics 
+  - Core, Term 2, PGP Finance
+
+- Financial Modeling 
   - Core, Term 3, PGP Finance 
   
-- Fixed Income Securities [2025]
+- Fixed Income Securities 
   - Core, Term 4, PGP Finance 
   - Elective, Term 4, PGP 
 
-- Financial Risk Management [2025]
+- Financial Risk Management
   - Core, Term 5, PGP Finance
   
-- Financial Econometrics [2025]
-  - Core, Term 2, PGP Finance
+
 
 
 
