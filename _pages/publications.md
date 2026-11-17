@@ -15,6 +15,11 @@ author_profile: true
   {% include archive-single.html %}
 {% endfor %}
 
+
+- Abhinav Anand, Jalaj Pathak, Arun Upadhyay and Chi Zhang. Beyond Disclosure:
+Board Gender Diversity, Climate Risk Communication, and Environmental 
+Performance. *<u>The Financial Review </u>*, Forthcoming.
+
 - Abhinav Anand, Xing Huan and Jalaj Pathak. 
 10-K Readability and Shareholder Proposals on Corporate Governance. 
 *<u>Corporate Governance: An International Review</u>*, 34, no. 1: 18–40. (2026).

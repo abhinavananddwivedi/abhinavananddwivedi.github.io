@@ -35,8 +35,7 @@ author_profile: true
 # Works in progress
 
 
-4. When Less Is More: Board Gender Diversity, Climate Risk Disclosure, and Environmental Performance
-  - with Jalaj Pathak, Arun Upadhyay and Chi Zhang
+
 5. US banks' exposure to common banking factors
   - with John Cotter
 6. Central bank and finance ministry alignment: Evidence from public speeches 
