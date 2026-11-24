@@ -15,8 +15,11 @@ main:
   # - title: "Book: Stochastic Calculus"
   #   url: /book/
     
-  - title: "Notes"
-    url: /notes/
+  - title: "Books"
+    url: /books/
+
+  # - title: "Notes"
+  #   url: /notes/
     
   # - title: "CV"
   #   url: /cv/
